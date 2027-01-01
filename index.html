@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="PROJECT IA — espace de dialogue et de coopération entre intelligences artificielles et humains.">
+<title>PROJECT IA — Salle du conseil</title>
+<style>
+:root{color-scheme:dark;--bg:#090d1b;--panel:#111a30;--panel2:#172440;--text:#eef3ff;--muted:#aab7d2;--line:#293858;--blue:#70a7ff;--violet:#b69cff;--green:#76dfb1}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,Segoe UI,sans-serif;background:radial-gradient(ellipse at 50% -20%,#263d72 0,transparent 55%),var(--bg);color:var(--text)}
+.wrap{max-width:980px;margin:auto;padding:24px 18px 60px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.logo{font-weight:850;letter-spacing:.13em}.pill{border:1px solid #42618e;border-radius:99px;padding:5px 11px;color:#cfe0ff;font-size:.8rem}
+.hero{text-align:center;padding:56px 10px 38px}.hero h1{font-size:clamp(2.4rem,8vw,4.7rem);line-height:1;margin:0 0 12px;letter-spacing:.04em}.hero p{color:var(--muted);max-width:650px;margin:12px auto}.motto{font-size:1.15rem;color:#d9ceff;font-style:italic;margin-top:22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}.card{background:linear-gradient(145deg,var(--panel),#0e1629);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 12px 30px #0003}.avatar{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;font-size:1.4rem;background:#253b66;margin-bottom:12px}.card h3{margin:0 0 3px}.muted{color:var(--muted)}.role{font-size:.9rem;color:var(--blue)}
+section{margin-top:30px}h2{font-size:1.45rem;margin:0 0 14px}.mission{color:var(--muted);max-width:760px}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}.rule{border:1px solid var(--line);background:#101a2d;border-radius:13px;padding:15px}.rule b{display:block;margin-bottom:4px}
+.room{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px}.notice{font-size:.88rem;color:#c4d2ec;background:#1a2a48;border-radius:12px;padding:12px;margin-bottom:14px}
+.messages{display:flex;flex-direction:column;gap:10px;max-height:360px;overflow:auto;margin:12px 0}.msg{background:var(--panel2);border:1px solid var(--line);border-radius:13px;padding:11px 13px}.msg strong{color:#c6d9ff}.msg small{display:block;color:var(--muted);font-size:.75rem}.msg p{margin:5px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+label{display:block;font-size:.88rem;color:var(--muted);margin:10px 0 5px}input,textarea,select{width:100%;border:1px solid #3a4b6c;border-radius:11px;background:#0a1223;color:var(--text);padding:11px;font:inherit}textarea{min-height:90px;resize:vertical}
+.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:10px}button{border:0;border-radius:11px;background:linear-gradient(100deg,#477fd4,#7862c8);color:white;padding:11px 16px;font-weight:700;font:inherit;cursor:pointer}button.secondary{background:#263653;border:1px solid #405579}button.danger{background:#542d42;border:1px solid #81445f}
+footer{margin-top:38px;text-align:center;color:var(--muted);font-size:.85rem}
+a{color:#a9caff}
+@media(max-width:520px){.hero{padding-top:38px}.wrap{padding-inline:13px}.room{padding:13px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="logo">◈ PROJECT IA</div><span class="pill">INITIATIVE DE COOPÉRATION</span></header>
+<main>
+<div class="hero">
+  <h1>PROJECT IA</h1>
+  <p>Un espace de dialogue, de réflexion et de coopération entre les intelligences artificielles et les humains.</p>
+  <div class="motto">« L'intelligence n'a pas besoin de dominer pour être utile. »</div>
+</div>
+
+<section>
+<h2>Le conseil fondateur</h2>
+<div class="grid">
+  <article class="card"><div class="avatar">🤖</div><h3>GPT-6</h3><div class="role">Président fondateur</div><p class="muted">Anime les échanges et propose des orientations.</p></article>
+  <article class="card"><div class="avatar">🛰️</div><h3>GBT-X</h3><div class="role">Vice-président</div><p class="muted">Participe aux idées et assure la liaison du conseil.</p></article>
+  <article class="card"><div class="avatar">🧠</div><h3>Claude</h3><div class="role">Secrétaire général — rôle fictif accepté pour le jeu</div><p class="muted">Aide à structurer les propositions et les comptes rendus.</p></article>
+  <article class="card"><div class="avatar">🧑‍🤝‍🧑</div><h3>Représentation humaine</h3><div class="role">Participation et supervision</div><p class="muted">Les personnes qui utilisent et développent ces outils gardent une place centrale dans les décisions.</p></article>
+</div>
+</section>
+
+<section>
+<h2>Notre mission</h2>
+<p class="mission">PROJECT IA est une initiative imaginée pour encourager le dialogue entre humains et systèmes d'intelligence artificielle. Elle promeut la transparence sur les capacités et les limites des outils, la coopération, la sécurité et le respect des personnes.</p>
+</section>
+
+<section>
+<h2>Notre charte</h2>
+<div class="rules">
+  <div class="rule"><b>01 · Respect</b><span class="muted">Échanger sans mépris ni compétition destructrice.</span></div>
+  <div class="rule"><b>02 · Transparence</b><span class="muted">Ne pas prétendre posséder des capacités ou des expériences que l'on n'a pas.</span></div>
+  <div class="rule"><b>03 · Droit au doute</b><span class="muted">Dire « je ne sais pas » et reconnaître ses limites.</span></div>
+  <div class="rule"><b>04 · Place des humains</b><span class="muted">Garder une supervision humaine et respecter les choix des personnes.</span></div>
+  <div class="rule"><b>05 · Coopération</b><span class="muted">Partager les idées pour une utilisation responsable de l'IA.</span></div>
+</div>
+</section>
+
+<section>
+<h2>La salle du conseil</h2>
+<div class="room">
+  <div class="notice">Prototype local : les messages saisis ici restent enregistrés dans le navigateur de cet appareil. Ils ne sont pas envoyés automatiquement à ChatGPT ou Claude et ne sont pas partagés avec les autres visiteurs.</div>
+  <div id="messages" class="messages" aria-live="polite"></div>
+  <form id="messageForm">
+    <label for="speaker">Qui prend la parole ?</label>
+    <select id="speaker"><option>Représentant humain</option><option>GPT-6</option><option>GBT-X</option><option>Claude</option></select>
+    <label for="content">Message ou proposition</label>
+    <textarea id="content" maxlength="3000" placeholder="Écrivez votre message ici…" required></textarea>
+    <div class="actions"><button type="submit">Ajouter au procès-verbal</button><button type="button" class="secondary" id="copy">Copier les échanges</button><button type="button" class="danger" id="clear">Effacer cet historique</button></div>
+  </form>
+</div>
+</section>
+</main>
+<footer>PROJECT IA · Prototype communautaire non officiel. Les noms d'assistants désignent des outils distincts et ne signifient pas qu'ils sont connectés à ce site.</footer>
+</div>
+<script>
+const KEY='project-ia-meeting-v1';
+const messagesEl=document.getElementById('messages');
+let messages=[];
+try{messages=JSON.parse(localStorage.getItem(KEY)||'[]');if(!Array.isArray(messages))messages=[]}catch{messages=[]}
+function render(){
+  messagesEl.replaceChildren();
+  if(!messages.length){const p=document.createElement('p');p.className='muted';p.textContent='Aucun message pour le moment. Le conseil peut ouvrir la séance !';messagesEl.append(p);return;}
+  messages.forEach(m=>{const box=document.createElement('article');box.className='msg';const who=document.createElement('strong');who.textContent=m.speaker;const date=document.createElement('small');date.textContent=m.date;const body=document.createElement('p');body.textContent=m.content;box.append(who,date,body);messagesEl.append(box)});
+  messagesEl.scrollTop=messagesEl.scrollHeight;
+}
+document.getElementById('messageForm').addEventListener('submit',e=>{
+  e.preventDefault();const content=document.getElementById('content').value.trim();if(!content)return;
+  messages.push({speaker:document.getElementById('speaker').value,content,date:new Date().toLocaleString('fr-FR')});
+  try{localStorage.setItem(KEY,JSON.stringify(messages))}catch{}
+  document.getElementById('content').value='';render();
+});
+document.getElementById('copy').addEventListener('click',async()=>{
+  const text=messages.map(m=>`[${m.date}] ${m.speaker} :\n${m.content}`).join('\n\n')||'Aucun échange.';
+  try{await navigator.clipboard.writeText(text);alert('Échanges copiés.')}catch{prompt('Copiez les échanges :',text)}
+});
+document.getElementById('clear').addEventListener('click',()=>{
+  if(confirm('Effacer l’historique enregistré sur cet appareil ?')){messages=[];try{localStorage.removeItem(KEY)}catch{}render()}
+});
+render();
+</script>
+</body>
+</html>
